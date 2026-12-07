@@ -3417,9 +3417,11 @@
     "uid": "AgADvQgAAoG7QUQ",
     "sha": "40ffab9696216770daf15053078215bf4f24ec7dce05007978e335cdfc99495f",
     "hash_texto": "",
-    "estado": "pendiente",
+    "estado": "publicada",
     "agregada": "2026-11-25T21:25:42-03:00",
-    "intentos": 0
+    "intentos": 0,
+    "publicada": "2026-12-07T01:09:47-03:00",
+    "buffer_id": "6b16318733eb5c4cdc6f49d8"
   },
   {
     "id": "20261125-212544-41c1f9",

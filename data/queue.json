@@ -2597,9 +2597,11 @@
     "uid": "AgAD7wgAAsCWCUc",
     "sha": "95883d063e6c504a0afc299ca15c32bd212aedf6b9538a4b2b45c834179fd2f3",
     "hash_texto": "",
-    "estado": "pendiente",
+    "estado": "publicada",
     "agregada": "2026-10-27T19:59:00-03:00",
-    "intentos": 0
+    "intentos": 0,
+    "publicada": "2026-12-10T01:02:36-03:00",
+    "buffer_id": "6b1a2458563a660e27987cf6"
   },
   {
     "id": "20261027-195902-7739e2",

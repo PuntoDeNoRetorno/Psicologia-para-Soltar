@@ -2741,9 +2741,11 @@
     "uid": "AgAD-AgAAsCWCUc",
     "sha": "e046d12a89ab1b6595721514d8c17614de692973a45e78c8f21ad9129ffdc95f",
     "hash_texto": "",
-    "estado": "pendiente",
+    "estado": "publicada",
     "agregada": "2026-10-27T19:59:15-03:00",
-    "intentos": 0
+    "intentos": 0,
+    "publicada": "2026-12-14T01:20:35-03:00",
+    "buffer_id": "6b1f6e88bee0e9daae1fc643"
   },
   {
     "id": "20261027-195917-519094",

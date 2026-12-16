@@ -2821,9 +2821,11 @@
     "uid": "AgAD_QgAAsCWCUc",
     "sha": "8f5c6901adb956e63983d9071af6eaef94c123f55063f17c50324250ae8f5e90",
     "hash_texto": "",
-    "estado": "pendiente",
+    "estado": "publicada",
     "agregada": "2026-10-27T19:59:24-03:00",
-    "intentos": 0
+    "intentos": 0,
+    "publicada": "2026-12-16T03:27:39-03:00",
+    "buffer_id": "6b222f57392630679047b1b5"
   },
   {
     "id": "20261027-195925-020765",

@@ -3955,8 +3955,10 @@
     "uid": "AgADTgoAAmCuwEQ",
     "sha": "9ad027806ecb53c2b5325ba3803dbfa4887810644c6b3c77da1504b8af0621de",
     "hash_texto": "",
-    "estado": "pendiente",
+    "estado": "publicada",
     "agregada": "2026-12-08T21:00:41-03:00",
-    "intentos": 0
+    "intentos": 0,
+    "publicada": "2026-12-25T23:53:06-03:00",
+    "buffer_id": "6b2f2c0d73b72b98a4ef2cfd"
   }
 ]
